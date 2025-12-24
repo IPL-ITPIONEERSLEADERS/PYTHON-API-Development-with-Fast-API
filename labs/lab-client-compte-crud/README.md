@@ -1,4 +1,4 @@
-# 🔹 Lab 1 : CRUD Client et Compte basique, gestion des relations
+# 🔹 Lab 02 : CRUD Client et Compte basique, gestion des relations
 
 ## 🎯 Objectif
 Créer un modèle `Client`, un modèle `Compte` et implémenter un CRUD basique avec FastAPI + MySQL.

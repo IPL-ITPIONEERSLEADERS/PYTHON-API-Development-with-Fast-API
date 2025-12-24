@@ -4,6 +4,7 @@ python -m venv venv
 source venv/bin/activate   # Linux/Mac
 # ou
 venv\Scripts\activate      # Windows
+
 pip install -r requirements.txt
 
 uvicorn main:app --reload --host 0.0.0.0 --port 8000
@@ -67,3 +68,27 @@ uvicorn main:app --reload --host 0.0.0.0 --port 8000
 ![MySQL](shared/images/mysql.png)
 
 ![Accès depuis le navigateur](shared/images/browser_get.png)
+
+
+# Lab 3 : Dans ce lab nous allons ajouter la secu (auth et athz) avec défalcation des APIs sur différents fichiers
+
+- /auth/users : en standards OPEN API, cette endpoint ajoute un user. Le code est dans un fichier .py à part pour les api de l'auth. Faut alimenter la base des users.
+
+![Créer un user](shared/images/create_user.png)
+
+- Deux façons pour générer un token
+
+![Input Form](shared/images/gen_token_form_body.png)
+
+![Json Form](shared/images/gen_token_json_body.png)
+
+- Un exemple d'endpoint sécurisé qui ne fonctionne qu'avec un token JWT (Bearer)
+
+![Without Token](shared/images/secure_endpoint.png)
+
+![Valid Token](shared/images/valid_token.png)
+
+- La sécu c'est les droits mis à part l'auth, admin role uniquement
+
+![Admin Role requested](shared/images/authorisation.png)
+
